@@ -1,0 +1,3 @@
+- Assignments are named according to topic and number: assignment_\[topic]\[_number]
+- All data is in data/ folder
+- Please don't forget to input your connection info in [Pandas second task](assignment_pandas_2.ipynb) 
